@@ -1,3 +1,4 @@
+// Modified by ailog for the ESP32-S3 offline ASR and speech synthesis demo.
 // Author: @nnn112358 (https://github.com/nnn112358)
 // Chibi-ASR for M5Stack CoreP4X (ESP32-P4)
 // SPDX-License-Identifier: Apache-2.0

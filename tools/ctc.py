@@ -1,3 +1,4 @@
+# Modified by ailog to omit decoder tensors from the CTC-only model.
 # Author: @nnn112358 (https://github.com/nnn112358)
 # Chibi-ASR for M5Stack CoreP4X (ESP32-P4)
 # SPDX-License-Identifier: Apache-2.0
