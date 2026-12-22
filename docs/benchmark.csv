@@ -1,0 +1,4 @@
+board,mode,input_ms,asr_ms,yomi_ms,tts_ms,audio_ms,total_rtf
+corep4x,paced,10000,3678,585,471,8469,0.4734
+cores3,batch,10000,15940,4760,2124,8479,2.2824
+stopwatch,batch,10000,10955,2932,1496,8479,1.5383
