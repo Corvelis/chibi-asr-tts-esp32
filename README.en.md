@@ -6,16 +6,31 @@
 
 ## Demos
 
-[**Watch the CoreP4X demo** (9 seconds)](docs/demo/chibi-asr-tts-corep4x.mp4)
+All three videos include sound and preserve the actual wait between recording and playback.
+
+### CoreP4X (9 seconds)
 
 The speaker says “I’ll repeat exactly what I said” in Japanese. About two seconds after recording stops, the character starts repeating the sentence. The video shows a five-second recording limit. The current limit is 60 seconds.
 
-| Video | What to look for |
-| --- | --- |
-| [CoreP4X and CoreS3 side by side (17 seconds)](docs/demo/chibi-asr-tts-demo.mp4) | Both devices record the same utterance. Hear CoreP4X on the left respond first, followed by CoreS3 on the right. |
-| [StopWatch (19 seconds)](docs/demo/chibi-asr-tts-stopwatch.mp4) | Follow the transcript on the round display and the timing breakdown for each stage. |
+https://github.com/user-attachments/assets/9fc390e6-45fd-465d-a2e2-c834721c0e7e
 
-All three videos include sound and preserve the actual wait between recording and playback.
+[Open MP4](docs/demo/chibi-asr-tts-corep4x.mp4)
+
+### CoreP4X and CoreS3 side by side (17 seconds)
+
+Both devices record the same utterance. Hear CoreP4X on the left respond first, followed by CoreS3 on the right.
+
+https://github.com/user-attachments/assets/734faf7a-956d-4027-bda7-9e5134c212df
+
+[Open MP4](docs/demo/chibi-asr-tts-demo.mp4)
+
+### StopWatch (19 seconds)
+
+Follow the transcript on the round display and the timing breakdown for each stage.
+
+https://github.com/user-attachments/assets/3f4ee0c1-73d6-4703-b72c-970e81978282
+
+[Open MP4](docs/demo/chibi-asr-tts-stopwatch.mp4)
 
 ## Try it
 

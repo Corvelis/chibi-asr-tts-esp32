@@ -6,16 +6,31 @@
 
 ## 動作デモ
 
-[**CoreP4X で試す**（動画・9秒）](docs/demo/chibi-asr-tts-corep4x.mp4)
+3本とも音声付きです。録音を止めてから読み上げるまでの待ち時間もそのまま収録しています。
+
+### CoreP4X（9秒）
 
 「僕が言ったことをそのまましゃべるよ」と話しかけると、録音を止めてから約2秒でキャラクターが同じ文を読み上げます。動画では録音の上限が5秒と表示されますが、現在は60秒です。
 
-| 動画 | 見どころ |
-| --- | --- |
-| [CoreP4X と CoreS3 の比較（17秒）](docs/demo/chibi-asr-tts-demo.mp4) | 同じ声を2台で録音し、順番に読み上げます。左が CoreP4X、右が CoreS3 です。 |
-| [StopWatch（19秒）](docs/demo/chibi-asr-tts-stopwatch.mp4) | 丸い画面で認識文を確認できます。録音から再生までの各処理にかかった時間も表示します。 |
+https://github.com/user-attachments/assets/9fc390e6-45fd-465d-a2e2-c834721c0e7e
 
-3本とも音声付きです。録音を止めてから読み上げるまでの待ち時間もそのまま収録しています。
+[MP4 を開く](docs/demo/chibi-asr-tts-corep4x.mp4)
+
+### CoreP4X と CoreS3 の比較（17秒）
+
+同じ声を2台で録音し、順番に読み上げます。左が CoreP4X、右が CoreS3 です。
+
+https://github.com/user-attachments/assets/734faf7a-956d-4027-bda7-9e5134c212df
+
+[MP4 を開く](docs/demo/chibi-asr-tts-demo.mp4)
+
+### StopWatch（19秒）
+
+丸い画面で認識文を確認できます。録音から再生までの各処理にかかった時間も表示します。
+
+https://github.com/user-attachments/assets/3f4ee0c1-73d6-4703-b72c-970e81978282
+
+[MP4 を開く](docs/demo/chibi-asr-tts-stopwatch.mp4)
 
 ## 使い方
 
