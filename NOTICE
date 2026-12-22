@@ -54,3 +54,13 @@ Uses chibi-asr-base from https://github.com/simulacra-inc/chibi-asr
 https://huggingface.co/simulacra-inc/chibi-asr/tree/bee9f64dd4298ae1edae0ddcab22ff058512387f
 https://huggingface.co/AILogDev/chibi-tts-ailog/tree/c40de7f23ed963e0195401d69d13c51a4cd90839
 各ファイルの取得先と SHA-256 は tools/models.json を参照してください。
+
+表示用フォントとグラフィックス
+M5GFX の lgfxJapanGothic_20 は IPAゴシックから変換されたフォントで、
+IPAフォントライセンスv1.0 に従います。Font2 と LovyanGFX などの
+権利表示、原版への置き換え手順は licenses/display/README.md にあります。
+
+CoreS3 と StopWatch のファームウェア
+Arduino-ESP32 2.0.17 を使用しています。Arduino コアのライセンスは
+GNU LGPL 2.1 です。配布 ZIP の licenses/LGPL-2.1.txt に原文を、
+source/ にソースと再リンク手順を同梱しています。

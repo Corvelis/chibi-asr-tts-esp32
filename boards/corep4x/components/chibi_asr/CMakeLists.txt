@@ -1,3 +1,4 @@
+# Modified by ailog for ESP32-P4 build flags and generated model headers.
 set(CHIBI_ASR_SRCS
     "src/model_loader.cpp"
     "src/runtime.cpp"
